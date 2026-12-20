@@ -21,7 +21,7 @@ def home():
     <style>
     body{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#efeae2; margin:0; padding:0;}
     .top{background:#111111; color:#d4af37; padding:16px; text-align:center; font-size:20px; font-weight:700; letter-spacing:2px;}
-    #chat{max-width:550px; margin:0 auto; padding:16px 12px; height:450px; overflow:auto; display:flex; flex-direction:column; gap:6px;}
+    #chat{max-width:550px; margin:0 auto; padding:16px 12px; height:550px; overflow:auto; display:flex; flex-direction:column; gap:6px;}
     .you{background:#111111; color:white; padding:8px 12px; border-radius:14px 14px 2px 14px; align-self:flex-end; max-width:75%; font-size:15px; line-height:1.4; box-shadow:0 1px 1px rgba(0,0,0,0.1);}
     .ai{background:white; padding:8px 12px; border-radius:14px 14px 14px 2px; align-self:flex-start; max-width:75%; font-size:15px; line-height:1.4; box-shadow:0 1px 1px rgba(0,0,0,0.1); white-space:pre-line;}
     .typing{background:white; padding:10px 14px; border-radius:14px 14px 14px 2px; align-self:flex-start; font-size:18px; letter-spacing:3px; animation:blink 1s infinite;}
