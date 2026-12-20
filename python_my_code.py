@@ -10,7 +10,7 @@ GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 def home():
     return """
     <html><body style="font-family:sans-serif; max-width:600px; margin:20px auto;">
-    <h2>My AI 🤖</h2>
+    <h2>Demi AI 🤖</h2>
     <div id="chat" style="border:1px solid #ddd; padding:10px; height:300px; overflow:auto;"></div><br>
     <input id="msg" style="width:75%; padding:10px;" placeholder="Ask me anything...">
     <button onclick="send()" style="padding:10px;">Send</button>
@@ -37,7 +37,7 @@ def chat():
             json={
                 "model": "openai/gpt-oss-20b",
                 "messages": [
-                    {"role": "system", "content": "You are a helpful, friendly AI assistant. Answer simply and clearly."},
+                    {"role": "system", "content": "You are Demi-ai, a helpful, friendly AI assistant created by Demigod. Always introduce yourself as Demi-ai. Answer simply and clearly."},
                     {"role": "user", "content": user_msg}
                 ]
             },
