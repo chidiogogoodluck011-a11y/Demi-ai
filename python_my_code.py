@@ -36,6 +36,7 @@ def home():
     <div class="box">
     <input id="msg" placeholder="Message Demi-ai..." onkeydown="if(event.key==='Enter') send()">
     <button onclick="send()">Send</button>
+    <button onclick="clearchat()" style="background:#ddd; color:#111; padding:12px 16px;">Clear</button>
     </div>
     <script>
     async function send(){
@@ -54,6 +55,9 @@ def home():
       document.getElementById('typing').remove();
       document.getElementById('chat').innerHTML += '<div class="ai">'+d.reply+'</div>';
       document.getElementById('chat').scrollTop = document.getElementById('chat').scrollHeight;
+    }
+    function clearChat(){
+      document.getElementById('chat').innerHTML = '';
     }
     </script></body></html>
     """
