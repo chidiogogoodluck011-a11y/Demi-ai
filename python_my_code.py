@@ -29,6 +29,26 @@ def home():
     .box{max-width:650px; margin:0 auto; padding:10px; display:flex; gap:8px; background:#efeae2;}
     input{flex:1; padding:12px 16px; border-radius:25px; border:none; outline:none; font-size:15px;}
     button{background:#111111; color:#d4af37; border:none; padding:12px 22px; border-radius:25px; font-weight:bold; cursor:pointer;}
+    /* FIX LAYOUT */
+    html, body {
+      height: 100dvh;
+    }
+    body{
+      display: flrx;
+      flex-direction: column
+      margin: 0;
+    }
+    .top {
+      flex-shrink: 0;
+    }
+    #chat {
+      flex: 1;
+      overflow-y: auto;
+    }
+    .box {
+      flex-shrink: 0;
+      margin-top: auto;
+    }
     </style></head>
     <body>
     <div class="top">DEMI-AI</div>
