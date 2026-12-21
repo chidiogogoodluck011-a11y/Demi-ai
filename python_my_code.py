@@ -61,6 +61,15 @@ def home():
 @app.route('/chat', methods=['POST'])
 def chat():
     user_msg = request.json.get('message', '')
+    # IMAGE MODE - if user says "imagine" or "draw"
+    low = user_msg.lower()
+    if low.startswitch("imagine") or low.startswitch("draw") or low.startswitch("/imagine"):
+        prompt = user_msg.replace("imagine", "").replace("draw", "").replace("/imagine", "").strip()
+        if not prompt:
+            prompt = "a cute cat"
+        import urllib.parse
+        img_url = f"https://image.pollination.ai/prompt/{urllib.parse.quote(prompt)}"
+        return jsonify({"reply": f'<img src="{img_url}" style="width:100%; border-radius:12px;">'})
     try:
         r = requests.post(
             "https://api.groq.com/openai/v1/chat/completions",
